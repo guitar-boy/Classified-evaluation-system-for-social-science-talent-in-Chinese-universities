@@ -1,0 +1,28 @@
+﻿Indicator ,Subjective weighting,Objective weighting,Game theory combination weighting 
+Political discipline,0.0477,0,0.0278
+Academic integrity,0.046,0,0.0268
+Educational background,0.0355,0,0.0207
+Professional title,0.0307,0,0.0179
+Professional background,0.0347,0.0985,0.0614
+Academic work experience,0.0307,0.0906,0.0557
+Quantity of representative works,0.017,0.0041,0.0116
+Originality,0.0557,0.0105,0.0368
+Cooperation rate,0.0396,0.0059,0.0255
+Cooperation breadth,0.0404,0.0475,0.0434
+Cooperation depth,0.0388,0.0362,0.0377
+Age,0.0307,0.005,0.02
+Output publication trend,0.0307,0.0695,0.0469
+Academic activity,0.0372,0.0463,0.041
+Quantity of representative works,0.0283,0.0651,0.0437
+Quality of representative works,0.0493,0.0615,0.0544
+Level of projects,0.0307,0.032,0.0312
+Project performance,0.038,0.0361,0.0372
+Proportion of vertical projects,0.0283,0.0124,0.0216
+Level of honors,0.001,0.0341,0.0345
+Quantity of honors,0.0291,0.0814,0.0509
+Level of awards,0.001,0.0365,0.035
+Quantity of awards,0.0291,0.0471,0.0366
+Social roles,0.0428,0.0218,0.034
+Academic influence,0.0533,0.0666,0.0589
+Social influence,0.0493,0.0914,0.0669
+,0.5824,0.4176,
